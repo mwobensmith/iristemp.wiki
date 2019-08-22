@@ -21,7 +21,7 @@ $ hi
 3. Run a basic test that only accesses the Iris API and nothing else
 ```
 $ api
-# Watch your mouse move in a Z formation
+# Watch your mouse move in a diagonal formation
 ```
 4. Run the sample tests
 ```
