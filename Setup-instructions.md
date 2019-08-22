@@ -43,7 +43,7 @@ $ iris -k
 $ git clone https://github.com/mwobensmith/iristemp
 $ cd iristemp
 # Run next line only if you've never run Iris on this machine before
-$ ./bootstrap/bootstrap.sh
+$ bootstrap\bootstrap.sh
 # Set environment variables
 $ setx PYTHONPATH %CD%
 $ setx IRIS_CODE_ROOT %CD%
