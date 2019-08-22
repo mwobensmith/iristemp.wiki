@@ -7,8 +7,8 @@ $ cd iristemp
 # Run next line only if you've never run Iris on this machine before
 $ ./bootstrap/bootstrap.sh
 # Set environment variables
-$ set PYTHONPATH=$PWD
-$ set IRIS_CODE_ROOT=$PWD
+$ export PYTHONPATH=$PWD
+$ export IRIS_CODE_ROOT=$PWD
 $ pipenv install
 $ pipenv shell
 ```
