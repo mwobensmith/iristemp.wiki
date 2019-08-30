@@ -6,11 +6,11 @@ $ git clone https://github.com/mwobensmith/iristemp
 $ cd iristemp
 # Run next line only if you've never run Iris on this machine before
 $ ./bootstrap/bootstrap.sh
+$ pipenv install
+$ pipenv shell
 # Set environment variables
 $ export PYTHONPATH=$PWD
 $ export IRIS_CODE_ROOT=$PWD
-$ pipenv install
-$ pipenv shell
 ```
 
 2. Run a basic test to make sure everything is installed
