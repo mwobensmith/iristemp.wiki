@@ -16,7 +16,7 @@ $ export IRIS_CODE_ROOT=$PWD
 2. Run a basic test that only accesses the Iris API and nothing else
 ```
 $ api-test
-# Watch your mouse move in a diagonal formation
+# Watch your mouse move in a square formation
 ```
 3. Run the sample tests
 ```
@@ -54,7 +54,7 @@ $ pipenv shell
 4. Run a basic test that only accesses the Iris API and nothing else
 ```
 $ api
-# Watch your mouse move in a Z formation
+# Watch your mouse move in a square formation
 ```
 5. Run the sample tests
 ```
