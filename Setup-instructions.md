@@ -13,25 +13,20 @@ $ export PYTHONPATH=$PWD
 $ export IRIS_CODE_ROOT=$PWD
 ```
 
-2. Run a basic test to make sure everything is installed
+2. Run a basic test that only accesses the Iris API and nothing else
 ```
-$ hi
-# outputs 'hello world'
-```
-3. Run a basic test that only accesses the Iris API and nothing else
-```
-$ api
+$ api-test
 # Watch your mouse move in a diagonal formation
 ```
-4. Run the sample tests
+3. Run the sample tests
 ```
 $ iris sample
 ```
-5. Run a Firefox test
+4. Run a Firefox test
 ```
 $ iris firefox -t basic_mouse_functions
 ```
-6. Open the Control Center.
+5. Open the Control Center.
 ```
 $ iris -k
 ```
@@ -56,25 +51,20 @@ $ pipenv install
 $ pipenv shell
 ```
 
-4. Run a basic test to make sure everything is installed
-```
-$ hi
-# outputs 'hello world'
-```
-5. Run a basic test that only accesses the Iris API and nothing else
+4. Run a basic test that only accesses the Iris API and nothing else
 ```
 $ api
 # Watch your mouse move in a Z formation
 ```
-6. Run the sample tests
+5. Run the sample tests
 ```
 $ iris sample
 ```
-7. Run a Firefox test
+6. Run a Firefox test
 ```
 $ iris firefox -t basic_mouse_functions
 ```
-8. Open the Control Center.
+7. Open the Control Center.
 ```
 $ iris -k
 ```
