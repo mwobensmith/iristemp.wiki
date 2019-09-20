@@ -9,9 +9,10 @@ $ cd iristemp
 ```
 $ ./bootstrap/bootstrap.sh
 ```
-* If you have ever attempted to run this test before, you should delete the virtualenv.
+* If you have ever attempted to run this test before, you should delete the virtualenv and cache.
 ```
 $ pipenv --rm
+$ pipenv lock --clear
 ```
 * Install the virtualenv.
 ```
@@ -65,6 +66,7 @@ $ setx IRIS_CODE_ROOT %CD%
 * If you have ever installed this test on your machine before, remove the virtualenv before continuing.
 ```
 $ pipenv --rm
+$ pipenv lock --clear
 ```
 * Create the virtualenv.
 ```
