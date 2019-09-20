@@ -46,7 +46,7 @@ $ iris -k
 
 **Windows:**
 
-1. Install a test project that uses Iris as a PyPI library.
+1. Install a test project that uses Iris as a library.
 ```
 $ git clone https://github.com/mwobensmith/iristemp
 $ cd iristemp
